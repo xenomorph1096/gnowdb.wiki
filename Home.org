@@ -1,0 +1,2 @@
+* Welcome to the gnowdb wiki!
+We are not ready to roll as yet!  Come back soon.  Meanwhile, checkout the project's _doc_ directory.
